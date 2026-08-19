@@ -1,0 +1,33 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA pred
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote pred (10 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hurd_s_coef
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote hurd_s_coef (1 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table fit_hurd_s created.
+NOTE: PROC SQL statement used.
+NOTE: DATA fit_hurd_s
+
+
+NOTE: Read 10 rows from fit_hurd_s.
+NOTE: Wrote fit_hurd_s (10 rows, 59 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

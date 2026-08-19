@@ -1,0 +1,26 @@
+                                                    Expert: year 98
+
+                                                   The FREQ Procedure
+
+------------------------------------------------- raceeth=1. NH_white --------------------------------------------------
+
+                                                                                                                 Cumulative    Cumulative
+Expert model dementia classification using race/ethnicity-specific cutoffs, year 98    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------------------------------------------------------------
+0                                                                                           2590     58.27         2590        58.27
+1                                                                                           1855     41.73         4445       100.00
+
+------------------------------------------------- raceeth=2. NH_black --------------------------------------------------
+
+                                                                                                                 Cumulative    Cumulative
+Expert model dementia classification using race/ethnicity-specific cutoffs, year 98    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------------------------------------------------------------
+1                                                                                           3060    100.00         3060       100.00
+
+------------------------------------------------- raceeth=3. Hispanic --------------------------------------------------
+
+                                                                                                                 Cumulative    Cumulative
+Expert model dementia classification using race/ethnicity-specific cutoffs, year 98    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------------------------------------------------------------
+0                                                                                            910     36.92          910        36.92
+1                                                                                           1555     63.08         2465       100.00
