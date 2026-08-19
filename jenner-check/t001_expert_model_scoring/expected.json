@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T07:56:00Z",
+  "_captured_run_id": "r_8dbb5498d94d4f1bb663fe86669751d5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote pred (10 rows, 44 columns).",
+    "NOTE: Table fit_expert created.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

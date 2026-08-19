@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hurd_model_scoring",
+  "source_file": "2. Apply new algorithms for dementia classifications_20241217.sas",
+  "source_blob_sha": "3e9b8786c3241b17546c8ccef6bebbb9c578a915",
+  "source_commit": "ef0a54fc7308f31b84f755ebb877a2f0f2f12fd7",
+  "notes": "HURD model %fit macro, self-respondent sub-model only (wave 98): PROBNORM() scoring formula (col1-col28 coefficients) gated on proxy_98=0, plus PROC MEANS. Upstream reads the RAND HRS panel extract and the 'Hurd_s' sheet of the coefficients workbook via PROC IMPORT + PROC TRANSPOSE; substituted with 10 rows of fully synthetic mock self-respondents and one made-up coefficient row in the transposed col1..col28 shape."
+}

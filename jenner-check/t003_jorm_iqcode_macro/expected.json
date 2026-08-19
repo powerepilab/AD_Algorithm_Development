@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T08:08:00Z",
+  "_captured_run_id": "r_d1d7411870fc4e4985558a0b17269e6c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote wave98raw (8 rows, 51 columns).",
+    "NOTE: Wrote wave_98 (8 rows, 72 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_jorm_iqcode_macro",
+  "source_file": "1. Extract variables for recommended models all HRS_20241217.sas",
+  "source_blob_sha": "77bc5f2bf919078001cdcf5f835a053f443773c4",
+  "source_commit": "ef0a54fc7308f31b84f755ebb877a2f0f2f12fd7",
+  "notes": "The %jorm macro (Jorm IQCODE proxy-cognition score), kept byte-for-byte as written upstream: ARRAY[16] processing, a DO i=1 to 16 scoring loop over better/same/worse proxy-rated memory-change items, the DK/RF-count suppression rule (4+ missing items sets IQCODE to missing), and the closing PROC MEANS. Upstream calls this against a restricted-access raw HRS wave file with real HRS codebook variable names; substituted with a small mock base skeleton + a mock wave98raw dataset (8 fake respondents, generic b1-16/g1-16/w1-16 item names) using the same 1-9 DK/RF/NotApplicable coding upstream documents in its own comments."
+}

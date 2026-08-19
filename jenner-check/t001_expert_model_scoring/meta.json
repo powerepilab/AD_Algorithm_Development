@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_expert_model_scoring",
+  "source_file": "2. Apply new algorithms for dementia classifications_20241217.sas",
+  "source_blob_sha": "3e9b8786c3241b17546c8ccef6bebbb9c578a915",
+  "source_commit": "ef0a54fc7308f31b84f755ebb877a2f0f2f12fd7",
+  "notes": "EXPERT model %fit macro (wave 98 only): logistic-style scoring formula (col1-col40 coefficients), race/ethnicity-specific probability cutoffs (0.27/0.32/0.46), and PROC FREQ with WEIGHT+BY+WHERE copied unmodified. Upstream reads restricted RAND HRS panel data and an Excel coefficients sheet neither of which is redistributable; substituted with 10 rows of fully synthetic mock respondents (fake hhid/pn, fake demographic/cognitive indicators) and one row of made-up coefficients."
+}
